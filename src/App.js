@@ -18,6 +18,14 @@ const content = [
   },
 ];
 
+// RENDER - process of converting React-Elements into DOM nodes and inserting them into the document
+// RENDER IS TRIGGERED --> RENDER PHASE --> COMMIT PHASE --> DOM UPDATE
+//                        |..........RENDERING...........|
+// RENDER PHASE - React calls components to get React-Elements, but does not update the DOM yet
+// COMMIT PHASE - React updates the DOM and refs. It also calls lifecycle methods and effects
+// RENDERING - React calls components to get React-Elements. It can be interrupted and restarted by React, but it cannot modify the DOM. It is a pure function of props and state
+// DOM UPDATE - React updates the DOM and refs. It also calls lifecycle methods and effects. It is a side effect of rendering
+
 export default function App() {
   return (
     <div>
