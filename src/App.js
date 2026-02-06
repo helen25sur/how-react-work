@@ -21,16 +21,18 @@ const content = [
 export default function App() {
   return (
     <div>
+      {/* REACT-Instance - using React-component */}
       <Tabbed content={content} />
     </div>
   );
 }
 
-function Tabbed({ content }) {
+function Tabbed({ content }) { // REACT-Component - function that returns React-Elements
   const [activeTab, setActiveTab] = useState(0);
 
   return (
     <div>
+      {/* REACT-Element - element, that return Component */}
       <div className="tabs">
         <Tab num={0} activeTab={activeTab} onClick={setActiveTab} />
         <Tab num={1} activeTab={activeTab} onClick={setActiveTab} />
